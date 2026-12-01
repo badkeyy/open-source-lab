@@ -1,0 +1,15 @@
+{
+  "name": "osl-security-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Demo for the Open Source Lab security lectures. Unsafe on purpose.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "lodash": "4.17.20",
+    "minimist": "1.2.5"
+  }
+}

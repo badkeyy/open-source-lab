@@ -1,0 +1,11 @@
+# Unsafe on purpose: script injection through the PR title.
+name: PR title
+on: pull_request
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          echo "Checking ${{ github.event.pull_request.title }}"
