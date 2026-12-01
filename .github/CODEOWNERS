@@ -1,0 +1,3 @@
+# Changes to CI need a review from somebody who knows the rules.
+/.github/workflows/  @badkeyy
+/.github/CODEOWNERS  @badkeyy
